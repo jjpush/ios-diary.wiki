@@ -1,4 +1,4 @@
-# Bank Manage
+# Diary
 Swift Style Guide
 =================
 
